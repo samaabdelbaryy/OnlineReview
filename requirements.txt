@@ -4,4 +4,4 @@ numpy
 plotly
 nltk
 joblib
-scikit-learn==X.Y.Z
+scikit-learn
