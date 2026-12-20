@@ -3,15 +3,21 @@ import json
 import os
 import re
 import string
-import joblib
-import nltk
+
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-from nltk.corpus import stopwords
-from nltk.stem import WordNetLemmatizer
-from nltk.tokenize import word_tokenize
+
+try:
+    import joblib
+    import nltk
+    from nltk.corpus import stopwords
+    from nltk.stem import WordNetLemmatizer
+    from nltk.tokenize import word_tokenize
+except ModuleNotFoundError as e:
+    st.error(f"Missing dependency: `{e.name}`. Add it to requirements.txt and reboot the app.")
+    st.stop()
 
 st.set_page_config(
     page_title="Online Product Reviews - Data Mining",
