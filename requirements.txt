@@ -4,4 +4,4 @@ numpy
 plotly
 nltk
 joblib
-scikit-learn==1.6.1
+scikit-learn
